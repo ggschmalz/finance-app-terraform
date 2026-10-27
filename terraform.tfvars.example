@@ -1,0 +1,22 @@
+# Exemplo de arquivo de valores para variáveis do Terraform
+# Copie este arquivo para terraform.tfvars e preencha com suas credenciais seguras:
+# cp terraform.tfvars.example terraform.tfvars
+
+aws_region   = "us-east-1"
+project_name = "finance-app"
+environment  = "dev"
+
+# Banco de Dados
+db_name           = "finance_db"
+db_username       = "postgres"
+db_password       = "DefinaUmaSenhaForte123!" # Substitua por uma senha segura
+db_instance_class = "db.t4g.micro"
+
+# Backend Django
+ec2_instance_type = "t3.micro"
+django_secret_key = "coloque-aqui-uma-chave-secreta-longa-e-aleatoria-para-o-django"
+django_debug      = "False"
+allowed_hosts     = "*"
+
+# Google OAuth2
+google_oauth2_client_id = "662162479617-pnmkdj5j19vkju5nucuvbmtbll6lv6ip.apps.googleusercontent.com"
